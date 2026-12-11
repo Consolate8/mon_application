@@ -2,7 +2,7 @@
 
 [Uploading 1124 (1).zip…]()
 [Uploading tp2.zip…]()
-
+cv_consolate
 
 
 <img width="1054" height="796" alt="tp8" src="https://github.com/user-attachments/assets/7d1cc486-f1c8-458d-b701-3c7c9ce28021" />
